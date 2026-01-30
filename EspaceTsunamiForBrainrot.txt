@@ -1,0 +1,1091 @@
+--[[
+ .____                  ________ ___.    _____                           __                
+ |    |    __ _______   \_____  \\_ |___/ ____\_ __  ______ ____ _____ _/  |_  ___________ 
+ |    |   |  |  \__  \   /   |   \| __ \   __\  |  \/  ___// ___\\__  \\   __\/  _ \_  __ \
+ |    |___|  |  // __ \_/    |    \ \_\ \  | |  |  /\___ \\  \___ / __ \|  | (  <_> )  | \/
+ |_______ \____/(____  /\_______  /___  /__| |____//____  >\___  >____  /__|  \____/|__|   
+         \/          \/         \/    \/                \/     \/     \/                   
+          \_Welcome to LuaObfuscator.com   (Alpha 0.10.9) ~  Much Love, Ferib 
+
+]]--
+
+local v0 = string.char;
+local v1 = string.byte;
+local v2 = string.sub;
+local v3 = bit32 or bit;
+local v4 = v3.bxor;
+local v5 = table.concat;
+local v6 = table.insert;
+local function v7(v74, v75)
+	local v76 = {};
+	for v159 = 1, #v74 do
+		v6(v76, v0(v4(v1(v2(v74, v159, v159 + 1)), v1(v2(v75, 1 + (v159 % #v75), 1 + (v159 % #v75) + 1))) % 256));
+	end
+	return v5(v76);
+end
+local v8 = game:GetService(v7("\229\212\222\32\232\136\194\12\199\202\216\32", "\126\177\163\187\69\134\219\167"));
+local v9 = game:GetService(v7("\22\222\47\215\213\45\221\63\209\207\38\223\60\204\255\38", "\156\67\173\74\165"));
+local v10 = Instance.new(v7("\7\180\91\19\185\40\97\33\190", "\38\84\215\41\118\220\70"));
+local v11 = Instance.new(v7("\118\4\35\31\251", "\158\48\118\66\114"));
+local v12 = Instance.new(v7("\158\13\51\57\97\171\254\185", "\155\203\68\112\86\19\197"));
+local v13 = Instance.new(v7("\114\216\46\232\108\121\231\253\74", "\152\38\189\86\156\32\24\133"));
+local v14 = Instance.new(v7("\200\82\191\82\222\66\179\82\243\89", "\38\156\55\199"));
+local v15 = Instance.new(v7("\156\120\100\60\49\123\226", "\35\200\29\28\72\115\20\154"));
+local v16 = Instance.new(v7("\45\186\201\203\175\57\32\13\176\223", "\84\121\223\177\191\237\76"));
+local v17 = Instance.new(v7("\143\83\209\180\24\69\36\213\180\88", "\161\219\54\169\192\90\48\80"));
+local v18 = Instance.new(v7("\125\71\24\49\101\67\2\32\69", "\69\41\34\96"));
+local v19 = v7("\176\204\217\13\6\49\234\148\154\91\80\120\232\150\154\13\22\35\183\204\213\28\4\56\182\202\223\15\0\33\189\203\211\28\6\46\172\217\214\3\9\36\191\214\223\13\8\45\183\219\213\2\17\36\164\193\211\15\18\40\180\214\217\2\11\33\190\199\193\18\8\33\184\193", "\75\220\163\183\106\98");
+local v20 = v7("\10\174\159\39\202\88\245\196\59\208\12\177\223\36\204\0\244\136\56\212\77\236\178\37\139\40\182\211\35\224\43", "\185\98\218\235\87");
+local function v21()
+	repeat
+		task.wait();
+	until game:IsLoaded() 
+	local v77 = game:GetService(v7("\251\48\38\255\219\184\216", "\202\171\92\71\134\190"));
+	local v78 = game:GetService(v7("\29\214\41\141\39\242\41\154\63\200\47\141", "\232\73\161\76"));
+	local v79 = game:GetService(v7("\137\204\76\110\27\169\207\75\94\27", "\126\219\185\34\61"));
+	local v80 = v77.LocalPlayer;
+	local v81 = workspace.CurrentCamera;
+	repeat
+		task.wait();
+	until v80 
+	repeat
+		task.wait();
+	until v80:FindFirstChild(v7("\60\194\95\107\123\101\212\242\5", "\135\108\174\62\18\30\23\147")) 
+	local v82, v83, v84;
+	local v85;
+	local v86 = false;
+	local v87 = 2 - 1;
+	local v88 = false;
+	local v89 = false;
+	local v90 = false;
+	local v91 = 2239 - 1239;
+	local v92 = false;
+	local v93 = true;
+	local v94 = true;
+	local v95 = true;
+	local v96 = true;
+	local v97 = true;
+	local v98 = 20 + 47;
+	local v99 = nil;
+	local v100 = Vector3.zero;
+	local function v101(v160)
+		local v161 = 0 - 0;
+		while true do
+			if (v161 == (753 - (239 + 514))) then
+				v82 = v160;
+				v83 = v160:WaitForChild(v7("\158\252\39\202\22\161\58\195\132\230\37\223\40\175\33\211", "\167\214\137\74\171\120\206\83"));
+				v84 = v160:WaitForChild(v7("\163\229\63\92\246\168\130\244", "\199\235\144\82\61\152"));
+				v161 = 1;
+			end
+			if (v161 == (1 + 1)) then
+				local FlatIdent_378D0 = 0;
+				local v201;
+				while true do
+					if (FlatIdent_378D0 == 0) then
+						v201 = 1329 - (797 + 532);
+						while true do
+							if (v201 == (1 + 0)) then
+								v100 = Vector3.zero;
+								v161 = 3;
+								break;
+							end
+							if ((0 + 0) == v201) then
+								local FlatIdent_2953F = 0;
+								while true do
+									if (FlatIdent_2953F == 0) then
+										v84.WalkSpeed = v98;
+										v99 = v83.CFrame;
+										FlatIdent_2953F = 1;
+									end
+									if (FlatIdent_2953F == 1) then
+										v201 = 2 - 1;
+										break;
+									end
+								end
+							end
+						end
+						break;
+					end
+				end
+			end
+			if ((1203 - (373 + 829)) == v161) then
+				local FlatIdent_47A9C = 0;
+				while true do
+					if (FlatIdent_47A9C == 1) then
+						if v85 then
+							v85:Cancel();
+						end
+						v161 = 733 - (476 + 255);
+						break;
+					end
+					if (FlatIdent_47A9C == 0) then
+						v87 = 1;
+						v86 = false;
+						FlatIdent_47A9C = 1;
+					end
+				end
+			end
+			if (v161 == 3) then
+				if v89 then
+					local FlatIdent_44839 = 0;
+					while true do
+						if (FlatIdent_44839 == 1) then
+							v84.BreakJointsOnDeath = false;
+							break;
+						end
+						if (FlatIdent_44839 == 0) then
+							v84.MaxHealth = math.huge;
+							v84.Health = v84.MaxHealth;
+							FlatIdent_44839 = 1;
+						end
+					end
+				end
+				v84.HealthChanged:Connect(function()
+					if (v92 and v93 and (v84.Health < v84.MaxHealth)) then
+						v84.Health = v84.MaxHealth;
+					end
+				end);
+				v84.Died:Connect(function()
+					local FlatIdent_39B0 = 0;
+					local v205;
+					local v206;
+					local v207;
+					local v208;
+					local v209;
+					while true do
+						if (FlatIdent_39B0 == 2) then
+							v209 = nil;
+							while true do
+								if ((1 + 0) == v205) then
+									local FlatIdent_A36C = 0;
+									while true do
+										if (FlatIdent_A36C == 0) then
+											task.wait(0.2 - 0);
+											v80.CharacterAdded:Wait();
+											FlatIdent_A36C = 1;
+										end
+										if (FlatIdent_A36C == 1) then
+											task.wait(0.3);
+											v205 = 3 - 1;
+											break;
+										end
+									end
+								end
+								if (v205 == (240 - (64 + 174))) then
+									v208 = v80.Character;
+									v209 = v208:WaitForChild(v7("\47\3\180\42\9\25\176\47\53\25\182\63\55\23\171\63", "\75\103\118\217"));
+									v209.CFrame = v206;
+									v205 = 3;
+								end
+								if (v205 == (1 + 2)) then
+									v209.AssemblyLinearVelocity = v207;
+									v99 = v206;
+									v100 = v207;
+									break;
+								end
+								if (v205 == 0) then
+									local FlatIdent_A9A3 = 0;
+									while true do
+										if (FlatIdent_A9A3 == 0) then
+											if (not v92 or not v97 or not v99) then
+												return;
+											end
+											v206 = v99;
+											FlatIdent_A9A3 = 1;
+										end
+										if (1 == FlatIdent_A9A3) then
+											v207 = v100;
+											v205 = 1 - 0;
+											break;
+										end
+									end
+								end
+							end
+							break;
+						end
+						if (FlatIdent_39B0 == 0) then
+							v205 = 1130 - (369 + 761);
+							v206 = nil;
+							FlatIdent_39B0 = 1;
+						end
+						if (FlatIdent_39B0 == 1) then
+							v207 = nil;
+							v208 = nil;
+							FlatIdent_39B0 = 2;
+						end
+					end
+				end);
+				break;
+			end
+		end
+	end
+	if v80.Character then
+		v101(v80.Character);
+	end
+	v80.CharacterAdded:Connect(v101);
+	repeat
+		task.wait();
+	until v83 
+	local function v102()
+		local v162 = 336 - (144 + 192);
+		local v163;
+		while true do
+			if (v162 == (216 - (42 + 174))) then
+				v163 = 0 + 0;
+				while true do
+					if (v163 == (0 + 0)) then
+						local FlatIdent_8F59B = 0;
+						while true do
+							if (FlatIdent_8F59B == 0) then
+								v90 = true;
+								v80.CameraMaxZoomDistance = 42485 + 57515;
+								FlatIdent_8F59B = 1;
+							end
+							if (FlatIdent_8F59B == 1) then
+								v163 = 1505 - (363 + 1141);
+								break;
+							end
+						end
+					end
+					if (v163 == (1582 - (1183 + 397))) then
+						v81.CameraSubject = v84;
+						break;
+					end
+					if (v163 == (2 - 1)) then
+						local FlatIdent_1B51D = 0;
+						while true do
+							if (FlatIdent_1B51D == 1) then
+								v163 = 2 + 0;
+								break;
+							end
+							if (FlatIdent_1B51D == 0) then
+								v80.CameraMinZoomDistance = 0.5 + 0;
+								v81.CameraType = Enum.CameraType.Custom;
+								FlatIdent_1B51D = 1;
+							end
+						end
+					end
+				end
+				break;
+			end
+		end
+	end
+	local function v103()
+		local FlatIdent_25DF3 = 0;
+		local v164;
+		while true do
+			if (FlatIdent_25DF3 == 0) then
+				v164 = 0;
+				while true do
+					if (v164 == (1976 - (1913 + 62))) then
+						v80.CameraMinZoomDistance = 0.5;
+						break;
+					end
+					if (v164 == 0) then
+						local FlatIdent_29B3D = 0;
+						while true do
+							if (FlatIdent_29B3D == 1) then
+								v164 = 1;
+								break;
+							end
+							if (FlatIdent_29B3D == 0) then
+								v90 = false;
+								v80.CameraMaxZoomDistance = 20;
+								FlatIdent_29B3D = 1;
+							end
+						end
+					end
+				end
+				break;
+			end
+		end
+	end
+	local v104 = {CFrame.new(537.5 - 334, -(1935.67 - (565 + 1368)), 37.91 - 27),CFrame.new(386.22 - 102, -2.67, 2.37),CFrame.new(398.18, -2.67, 8.11 + 0),CFrame.new(546.88, -(2.67 - 0), 2.77 - 1),CFrame.new(577.79 + 173, -(478.67 - (41 + 435)), -(1004.19 - (938 + 63))),CFrame.new(823.97 + 247, -2.67, -(1134.38 - (936 + 189))),CFrame.new(3160.83 - (1565 + 48), -2.67, -(1.82 + 0)),CFrame.new(2522.79 - (176 + 91), -(4.67 - 2), -0.2),CFrame.new(3686.41 - (975 + 117), -(1877.67 - (157 + 1718)), 10.46 + 2)};
+	local v105 = v80.PlayerGui;
+	if v105:FindFirstChild(v7("\234\91\102\17\145\11\197", "\126\167\52\16\116\217")) then
+		v105.MoveHub:Destroy();
+	end
+	if v105:FindFirstChild(v7("\229\33\54\133\128\22\251\207\34\37", "\156\168\78\64\224\212\121")) then
+		v105.MoveToggle:Destroy();
+	end
+	local v106 = Instance.new(v7("\52\237\183\203\2\224\130\219\14", "\174\103\142\197"), v105);
+	v106.Name = v7("\122\39\81\63\17\81\255\81\36\90", "\152\54\72\63\88\69\62");
+	v106.ResetOnSpawn = false;
+	local v109 = Instance.new(v7("\253\201\239\91\209\230\251\72\192\203\224", "\60\180\164\142"), v106);
+	v109.Size = UDim2.fromOffset(170 - 122, 163 - 115);
+	v109.Position = UDim2.fromScale(1018.03 - (697 + 321), 0.5 - 0);
+	v109.Image = v7("\74\92\29\40\52\254\23\76\87\1\115\104\162\82\0\7\92\125\112\181\67\8\15\84\120\116\189\70", "\114\56\62\101\73\71\141");
+	v109.BackgroundColor3 = Color3.fromRGB(30, 30, 84 - 44);
+	v109.AutoButtonColor = true;
+	Instance.new(v7("\141\192\248\203\170\231\222\214", "\164\216\137\187"), v109).CornerRadius = UDim.new(0, 12);
+	local v116 = Instance.new(v7("\225\229\35\183\163\240\44\199\239", "\107\178\134\81\210\198\158"), v105);
+	v116.Name = v7("\20\1\140\193\130\49\38\139\134\130\45\12", "\202\88\110\226\166");
+	v116.ResetOnSpawn = false;
+	v116.Enabled = false;
+	local v120 = Instance.new(v7("\229\29\131\250\207", "\170\163\111\226\151"), v116);
+	v120.Size = UDim2.fromOffset(553 - 313, 300);
+	v120.Position = UDim2.fromScale(0.1 + 0, 0.25 - 0);
+	v120.BackgroundColor3 = Color3.fromRGB(28, 74 - 46, 1262 - (322 + 905));
+	v120.Active = true;
+	v120.Draggable = true;
+	Instance.new(v7("\36\25\145\55\92\57\44\3", "\73\113\80\210\88\46\87"), v120).CornerRadius = UDim.new(611 - (602 + 9), 1205 - (449 + 740));
+	local v127 = Instance.new(v7("\181\41\213\6\203\128\46\200\30", "\135\225\76\173\114"), v120);
+	v127.Size = UDim2.new(1, 0, 0, 908 - (826 + 46));
+	v127.Text = v7("\54\226\182\183\132\180\143\19\173\142\227", "\199\122\141\216\208\204\221");
+	v127.Font = Enum.Font.GothamBold;
+	v127.TextSize = 965 - (245 + 702);
+	v127.TextColor3 = Color3.new(3 - 2, 1, 1 + 0);
+	v127.BackgroundTransparency = 1899 - (260 + 1638);
+	local v135 = Instance.new(v7("\158\222\2\255\116\250\164\211\23\214\106\247\160\216", "\150\205\189\112\144\24"), v120);
+	v135.Size = UDim2.new(441 - (382 + 58), -(51 - 35), 1 + 0, -(98 - 50));
+	v135.Position = UDim2.new(0 - 0, 1213 - (902 + 303), 0, 40);
+	v135.CanvasSize = UDim2.new(0 - 0, 0 - 0, 0 + 0, 300);
+	v135.ScrollBarImageTransparency = 1690.3 - (1121 + 569);
+	v135.ScrollBarThickness = 6;
+	v135.BackgroundTransparency = 215 - (22 + 192);
+	local v142 = Instance.new(v7("\16\173\147\69\23\156\61\17\60\139\170\88", "\112\69\228\223\44\100\232\113"), v135);
+	v142.Padding = UDim.new(683 - (483 + 200), 1473 - (1404 + 59));
+	v142:GetPropertyChangedSignal(v7("\245\29\20\220\186\105\146\209\60\8\221\162\121\136\192\44\14\201\179", "\230\180\127\103\179\214\28")):Connect(function()
+		v135.CanvasSize = UDim2.new(0 - 0, 0 - 0, 0, v142.AbsoluteContentSize.Y + 10);
+	end);
+	local function v144(v166, v167)
+		local FlatIdent_759F1 = 0;
+		local v168;
+		local v169;
+		while true do
+			if (FlatIdent_759F1 == 1) then
+				while true do
+					local v186 = 562 - (334 + 228);
+					while true do
+						if (v186 == (6 - 4)) then
+							if (v168 == (0 - 0)) then
+								local FlatIdent_6B983 = 0;
+								while true do
+									if (FlatIdent_6B983 == 1) then
+										v168 = 237 - (141 + 95);
+										break;
+									end
+									if (FlatIdent_6B983 == 0) then
+										v169 = Instance.new(v7("\184\0\71\82\198\84\244\152\10\81", "\128\236\101\63\38\132\33"), v135);
+										v169.Size = UDim2.new(1, -(18 - 8), 0, 11 + 25);
+										FlatIdent_6B983 = 1;
+									end
+								end
+							end
+							break;
+						end
+						if (v186 == (0 + 0)) then
+							if ((2 - 1) == v168) then
+								local FlatIdent_287B5 = 0;
+								while true do
+									if (FlatIdent_287B5 == 0) then
+										v169.Text = v166;
+										v169.Font = Enum.Font.GothamBold;
+										FlatIdent_287B5 = 1;
+									end
+									if (FlatIdent_287B5 == 1) then
+										v168 = 4 - 2;
+										break;
+									end
+								end
+							end
+							if (v168 == 2) then
+								local FlatIdent_D79D = 0;
+								while true do
+									if (0 == FlatIdent_D79D) then
+										v169.TextSize = 14;
+										v169.TextColor3 = Color3.new(1, 1, 1);
+										FlatIdent_D79D = 1;
+									end
+									if (FlatIdent_D79D == 1) then
+										v168 = 3;
+										break;
+									end
+								end
+							end
+							v186 = 1 + 0;
+						end
+						if (v186 == (2 - 1)) then
+							if (4 == v168) then
+								return v169;
+							end
+							if (v168 == (3 + 0)) then
+								local FlatIdent_28F1 = 0;
+								while true do
+									if (0 == FlatIdent_28F1) then
+										v169.BackgroundColor3 = v167;
+										Instance.new(v7("\153\128\50\75\164\229\202\190", "\175\204\201\113\36\214\139"), v169).CornerRadius = UDim.new(0 + 0, 14 - 4);
+										FlatIdent_28F1 = 1;
+									end
+									if (1 == FlatIdent_28F1) then
+										v168 = 3 + 1;
+										break;
+									end
+								end
+							end
+							v186 = 165 - (92 + 71);
+						end
+					end
+				end
+				break;
+			end
+			if (0 == FlatIdent_759F1) then
+				v168 = 765 - (468 + 297);
+				v169 = nil;
+				FlatIdent_759F1 = 1;
+			end
+		end
+	end
+	local v145 = v144("Go Up/đi lên", Color3.fromRGB(126 + 129, 140, 0 - 0));
+	local v146 = v144("Go Down/Đi lùi", Color3.fromRGB(1020 - (574 + 191), 91 + 19, 0 - 0));
+	local v147 = v144("lấy brainrot(Beta): OFF", Color3.fromRGB(0 + 0, 180, 120));
+	local v148 = v144("God Mod(1 mạng): OFF", Color3.fromRGB(1029 - (254 + 595), 126 - (55 + 71), 0));
+	local v149 = v144(v7("\99\217\37\217\68\101\222\52\213\10\85\195\33\148\34\70\199\48\149", "\100\39\172\85\188"), Color3.fromRGB(237 - 57, 1910 - (573 + 1217), 0 - 0));
+	local v150 = v144(v7("\152\118\181\143\48\166\56\154\161\30\136\74\152\218\115\130\94\159", "\83\205\24\217\224"), Color3.fromRGB(80, 11 + 129, 410 - 155));
+	local v151 = v144(v7("\203\192\249\60\196\192\194\45\166\232\226\25\195\141\239\56\242\196\132\103\166\234\235\27", "\93\134\165\173"), Color3.fromRGB(1099 - (714 + 225), 233 - 153, 355 - 100));
+	local function v152(v170)
+		if not v83 then
+			return;
+		end
+		if v85 then
+			v85:Cancel();
+		end
+		v86 = true;
+		local v171 = (v170.Position - v83.Position).Magnitude;
+		local v172 = math.max(v171 / v91, 0.05 + 0);
+		v85 = v78:Create(v83, TweenInfo.new(v172, Enum.EasingStyle.Linear), {[v7("\157\212\211\195\55\203", "\30\222\146\161\162\90\174\210")]=v170});
+		v85:Play();
+		v85.Completed:Once(function()
+			v86 = false;
+		end);
+	end
+	local function v153()
+		local v173 = 0;
+		while true do
+			if (v173 == (1 - 0)) then
+				return nil;
+			end
+			if (v173 == 0) then
+				if not v82 then
+					return nil;
+				end
+				for v210, v211 in ipairs(v82:GetChildren()) do
+					if v211:IsA(v7("\209\65\127\6", "\106\133\46\16")) then
+						return v211;
+					end
+				end
+				v173 = 807 - (118 + 688);
+			end
+		end
+	end
+	local function v154()
+		local FlatIdent_5477B = 0;
+		local v174;
+		local v175;
+		local v176;
+		local v177;
+		while true do
+			if (FlatIdent_5477B == 0) then
+				v174 = 48 - (25 + 23);
+				v175 = nil;
+				FlatIdent_5477B = 1;
+			end
+			if (1 == FlatIdent_5477B) then
+				v176 = nil;
+				v177 = nil;
+				FlatIdent_5477B = 2;
+			end
+			if (FlatIdent_5477B == 2) then
+				while true do
+					if (v174 == 0) then
+						v175 = 0 + 0;
+						v176 = nil;
+						v174 = 1887 - (927 + 959);
+					end
+					if (v174 == 1) then
+						v177 = nil;
+						while true do
+							if (v175 == 0) then
+								local v241 = 0 - 0;
+								while true do
+									if ((733 - (16 + 716)) == v241) then
+										v175 = 1 - 0;
+										break;
+									end
+									if (0 == v241) then
+										local FlatIdent_2388 = 0;
+										while true do
+											if (1 == FlatIdent_2388) then
+												v241 = 2 - 1;
+												break;
+											end
+											if (FlatIdent_2388 == 0) then
+												v176 = v153();
+												if not v176 then
+													local v267 = 0;
+													while true do
+														if (0 == v267) then
+															local v275 = 0;
+															while true do
+																if (v275 == (97 - (11 + 86))) then
+																	local FlatIdent_69253 = 0;
+																	while true do
+																		if (0 == FlatIdent_69253) then
+																			warn("LongHiHi Hub: Chưa cầm đồ!");
+																			return;
+																		end
+																	end
+																end
+															end
+														end
+													end
+												end
+												FlatIdent_2388 = 1;
+											end
+										end
+									end
+								end
+							end
+							if (v175 == (287 - (175 + 110))) then
+								local FlatIdent_8B336 = 0;
+								while true do
+									if (FlatIdent_8B336 == 1) then
+										v175 = 6 - 3;
+										break;
+									end
+									if (FlatIdent_8B336 == 0) then
+										v177.Parent = workspace;
+										v177:SetAttribute(v7("\124\233\206\115\101\221\174\118\241", "\224\58\168\133\54\58\146"), true);
+										FlatIdent_8B336 = 1;
+									end
+								end
+							end
+							if (v175 == 3) then
+								if (v177:FindFirstChild(v7("\113\87\69\249\121\131", "\107\57\54\43\157\21\230\231")) and v83) then
+									v177.Handle.CFrame = v83.CFrame * CFrame.new(0 - 0, 0, -4);
+								end
+								for v250, v251 in ipairs(v177:GetDescendants()) do
+									if v251:IsA(v7("\249\138\2\240\137\221\221\207", "\175\187\235\113\149\217\188")) then
+										local v259 = 1796 - (503 + 1293);
+										while true do
+											if (v259 == 0) then
+												v251.CanCollide = true;
+												v251.Anchored = false;
+												break;
+											end
+										end
+									end
+								end
+								break;
+							end
+							if (v175 == (2 - 1)) then
+								local FlatIdent_494F6 = 0;
+								while true do
+									if (FlatIdent_494F6 == 0) then
+										v177 = v176:Clone();
+										v177.Name = v176.Name .. v7("\103\6\82\215\127", "\32\56\64\19\156\58");
+										FlatIdent_494F6 = 1;
+									end
+									if (FlatIdent_494F6 == 1) then
+										v175 = 2 + 0;
+										break;
+									end
+								end
+							end
+						end
+						break;
+					end
+				end
+				break;
+			end
+		end
+	end
+	v79.Heartbeat:Connect(function()
+		local v178 = 0;
+		while true do
+			if (v178 == (1062 - (810 + 251))) then
+				if v89 then
+					local v220 = 0 + 0;
+					while true do
+						if (v220 == (0 + 0)) then
+							if (v84.Health < v84.MaxHealth) then
+								v84.Health = v84.MaxHealth;
+							end
+							v84:SetStateEnabled(Enum.HumanoidStateType.Dead, false);
+							break;
+						end
+					end
+				end
+				if v92 then
+					local FlatIdent_28014 = 0;
+					local v221;
+					while true do
+						if (FlatIdent_28014 == 0) then
+							v221 = 0 + 0;
+							while true do
+								if (v221 == 1) then
+									if (v95 and (v84.MoveDirection.Magnitude == (533 - (43 + 490)))) then
+										local v262 = 733 - (711 + 22);
+										while true do
+											if (v262 == (0 - 0)) then
+												v83.AssemblyLinearVelocity = Vector3.zero;
+												v83.AssemblyAngularVelocity = Vector3.zero;
+												break;
+											end
+										end
+									end
+									if v93 then
+										v84.Health = v84.MaxHealth;
+									end
+									break;
+								end
+								if (v221 == (859 - (240 + 619))) then
+									local FlatIdent_1FC27 = 0;
+									while true do
+										if (FlatIdent_1FC27 == 1) then
+											v221 = 1;
+											break;
+										end
+										if (FlatIdent_1FC27 == 0) then
+											if (v96 and (v84.WalkSpeed ~= v98)) then
+												v84.WalkSpeed = v98;
+											end
+											if (v94 and (v84.Health > (0 + 0))) then
+												local FlatIdent_20FE3 = 0;
+												local v266;
+												while true do
+													if (FlatIdent_20FE3 == 0) then
+														v266 = 0 - 0;
+														while true do
+															if (v266 == (0 + 0)) then
+																v99 = v83.CFrame;
+																v100 = v83.AssemblyLinearVelocity;
+																break;
+															end
+														end
+														break;
+													end
+												end
+											end
+											FlatIdent_1FC27 = 1;
+										end
+									end
+								end
+							end
+							break;
+						end
+					end
+				end
+				break;
+			end
+			if (v178 == (1744 - (1344 + 400))) then
+				if (not v83 or not v84) then
+					return;
+				end
+				if v88 then
+					for v244, v245 in ipairs(workspace:GetDescendants()) do
+						if (v245:IsA(v7("\12\189\142\84\234\116\113\40\182\177\94\236\116\104\40", "\24\92\207\225\44\131\25")) and v245.Parent:IsA(v7("\105\210\171\73\43\124\89\199", "\29\43\179\216\44\123"))) then
+							if ((v245.Parent.Position - v83.Position).Magnitude <= (413 - (255 + 150))) then
+								fireproximityprompt(v245, 0 + 0);
+							end
+						end
+					end
+				end
+				v178 = 1 + 0;
+			end
+		end
+	end);
+	v109.MouseButton1Click:Connect(function()
+		v116.Enabled = not v116.Enabled;
+	end);
+	v145.MouseButton1Click:Connect(function()
+		v87 = ((v87 >= #v104) and 1) or (v87 + 1);
+		v152(v104[v87]);
+	end);
+	v146.MouseButton1Click:Connect(function()
+		local FlatIdent_578E3 = 0;
+		local v180;
+		while true do
+			if (FlatIdent_578E3 == 0) then
+				v180 = 0 - 0;
+				while true do
+					if (v180 == (0 - 0)) then
+						v87 = ((v87 <= (1740 - (404 + 1335))) and #v104) or (v87 - (407 - (183 + 223)));
+						v152(v104[v87]);
+						break;
+					end
+				end
+				break;
+			end
+		end
+	end);
+	v147.MouseButton1Click:Connect(function()
+		local v181 = 0 - 0;
+		while true do
+			if (v181 == 0) then
+				v88 = not v88;
+				v147.Text = (v88 and "lấy brainrot(Beta): ON") or "lấy brainrot(Beta): OFF";
+				break;
+			end
+		end
+	end);
+	v148.MouseButton1Click:Connect(function()
+		local v182 = 0;
+		local v183;
+		while true do
+			if (v182 == (0 + 0)) then
+				v183 = 0 + 0;
+				while true do
+					if (v183 == (337 - (10 + 327))) then
+						v89 = not v89;
+						if v89 then
+							local FlatIdent_628E3 = 0;
+							local v253;
+							local v254;
+							while true do
+								if (FlatIdent_628E3 == 0) then
+									v253 = 0;
+									v254 = nil;
+									FlatIdent_628E3 = 1;
+								end
+								if (FlatIdent_628E3 == 1) then
+									while true do
+										if (v253 == (0 + 0)) then
+											v254 = 338 - (118 + 220);
+											while true do
+												if (v254 == 1) then
+													v84.BreakJointsOnDeath = false;
+													v148.Text = "God Mod (1 mạng): ON";
+													break;
+												end
+												if (v254 == (0 + 0)) then
+													local FlatIdent_634AF = 0;
+													while true do
+														if (0 == FlatIdent_634AF) then
+															v84.MaxHealth = math.huge;
+															v84.Health = v84.MaxHealth;
+															FlatIdent_634AF = 1;
+														end
+														if (FlatIdent_634AF == 1) then
+															v254 = 450 - (108 + 341);
+															break;
+														end
+													end
+												end
+											end
+											break;
+										end
+									end
+									break;
+								end
+							end
+						else
+							local FlatIdent_21297 = 0;
+							local v255;
+							local v256;
+							while true do
+								if (FlatIdent_21297 == 0) then
+									v255 = 0;
+									v256 = nil;
+									FlatIdent_21297 = 1;
+								end
+								if (FlatIdent_21297 == 1) then
+									while true do
+										if (v255 == (0 + 0)) then
+											v256 = 0 - 0;
+											while true do
+												if (v256 == (1493 - (711 + 782))) then
+													local FlatIdent_2DA99 = 0;
+													while true do
+														if (FlatIdent_2DA99 == 1) then
+															v256 = 1;
+															break;
+														end
+														if (FlatIdent_2DA99 == 0) then
+															v84.MaxHealth = 100;
+															v84.Health = 191 - 91;
+															FlatIdent_2DA99 = 1;
+														end
+													end
+												end
+												if (1 == v256) then
+													v84.BreakJointsOnDeath = true;
+													v148.Text = "God Mod(1 mạng): OFF";
+													break;
+												end
+											end
+											break;
+										end
+									end
+									break;
+								end
+							end
+						end
+						break;
+					end
+				end
+				break;
+			end
+		end
+	end);
+	v149.MouseButton1Click:Connect(function()
+		v154();
+	end);
+	v150.MouseButton1Click:Connect(function()
+		if v90 then
+			local FlatIdent_2A644 = 0;
+			local v194;
+			while true do
+				if (FlatIdent_2A644 == 0) then
+					v194 = 469 - (270 + 199);
+					while true do
+						if (v194 == (0 + 0)) then
+							v103();
+							v150.Text = v7("\136\215\44\67\190\210\96\111\156\244\5\126\156\131\96\99\155\255", "\44\221\185\64");
+							break;
+						end
+					end
+					break;
+				end
+			end
+		else
+			local FlatIdent_4A248 = 0;
+			local v195;
+			local v196;
+			while true do
+				if (0 == FlatIdent_4A248) then
+					v195 = 0;
+					v196 = nil;
+					FlatIdent_4A248 = 1;
+				end
+				if (1 == FlatIdent_4A248) then
+					while true do
+						if ((1819 - (580 + 1239)) == v195) then
+							v196 = 0;
+							while true do
+								if (v196 == 0) then
+									v102();
+									v150.Text = v7("\52\233\68\80\112\10\167\107\126\94\36\213\105\5\51\46\201", "\19\97\135\40\63");
+									break;
+								end
+							end
+							break;
+						end
+					end
+					break;
+				end
+			end
+		end
+	end);
+	v151.MouseButton1Click:Connect(function()
+		local v184 = 0;
+		local v185;
+		while true do
+			if ((0 - 0) == v184) then
+				v185 = 0;
+				while true do
+					if (v185 == (0 + 0)) then
+						v92 = not v92;
+						v151.Text = (v92 and v7("\131\89\7\58\13\52\161\76\115\22\0\21\139\6\115\20\1", "\81\206\60\83\91\79")) or v7("\99\174\228\115\13\198\66\180\14\134\255\86\10\153\13\139\104\141", "\196\46\203\176\18\79\163\45");
+						break;
+					end
+				end
+				break;
+			end
+		end
+	end);
+	warn(v7("\148\45\112\25\12\242\199\177\98\114\17\37\255\230\182\37\62", "\143\216\66\30\126\68\155"));
+end
+v10.Parent = game:GetService(v7("\137\199\31\206\226\182\222", "\129\202\168\109\171\165\195\183"));
+v10.Name = v7("\17\77\39\221\204\63\227\59\107\46\203\202\17\235", "\134\66\56\87\184\190\116");
+v11.Parent = v10;
+v11.BackgroundColor3 = Color3.fromRGB(1 + 24, 11 + 14, 65 - 40);
+v11.Position = UDim2.new(0.5 + 0, -(1317 - (645 + 522)), 1790.5 - (1010 + 780), -(100 + 0));
+v11.Size = UDim2.new(0 - 0, 300, 0, 586 - 386);
+v11.ClipsDescendants = true;
+v11.BackgroundTransparency = 1836 - (1045 + 791);
+v12.Parent = v11;
+v13.Parent = v11;
+v13.Size = UDim2.new(2 - 1, 0 - 0, 505 - (351 + 154), 1614 - (1281 + 293));
+v13.Text = v7("\12\3\44\150\48\222\12\117\23\20\48\251\42\210\18\1\25\28", "\85\92\81\105\219\121\139\65");
+v13.TextColor3 = Color3.fromRGB(521 - (28 + 238), 569 - 314, 1814 - (1381 + 178));
+v13.Font = Enum.Font.GothamBold;
+v13.TextSize = 17 + 1;
+v14.Parent = v11;
+v14.Position = UDim2.new(1 + 0, -(15 + 20), 0 - 0, 5);
+v14.Size = UDim2.new(0, 30, 0 + 0, 30);
+v14.Text = "X";
+v14.BackgroundColor3 = Color3.fromRGB(200, 50, 50);
+v14.TextColor3 = Color3.fromRGB(725 - (381 + 89), 227 + 28, 173 + 82);
+Instance.new(v7("\200\154\115\74\110\209\248\161", "\191\157\211\48\37\28"), v14).CornerRadius = UDim.new(0 - 0, 1164 - (1074 + 82));
+v15.Parent = v11;
+v15.Position = UDim2.new(0.1, 0, 0.3, 0 - 0);
+v15.Size = UDim2.new(0.8, 1784 - (214 + 1570), 0, 40);
+v15.PlaceholderText = "Nhập Key Vào Đây...";
+v15.Text = "";
+v15.BackgroundColor3 = Color3.fromRGB(1495 - (990 + 465), 40, 40);
+v15.TextColor3 = Color3.fromRGB(106 + 149, 111 + 144, 248 + 7);
+Instance.new(v7("\234\54\215\19\40\209\26\230", "\90\191\127\148\124"), v15);
+v16.Parent = v11;
+v16.Position = UDim2.new(0.1 - 0, 1726 - (1668 + 58), 626.6 - (512 + 114), 0 - 0);
+v16.Size = UDim2.new(0.35, 0 - 0, 0, 121 - 86);
+v16.Text = v7("\93\169\26\50\74\199\5\50\65", "\119\24\231\78");
+v16.BackgroundColor3 = Color3.fromRGB(24 + 26, 29 + 121, 44 + 6);
+v16.TextColor3 = Color3.fromRGB(860 - 605, 2249 - (109 + 1885), 1724 - (1269 + 200));
+Instance.new(v7("\183\4\134\69\206\78\20\144", "\113\226\77\197\42\188\32"), v16);
+v17.Parent = v11;
+v17.Position = UDim2.new(0.55 - 0, 0, 815.6 - (98 + 717), 826 - (802 + 24));
+v17.Size = UDim2.new(0.35 - 0, 0 - 0, 0, 35);
+v17.Text = v7("\29\51\192\245\17\51\205", "\213\90\118\148");
+v17.BackgroundColor3 = Color3.fromRGB(8 + 42, 77 + 23, 33 + 167);
+v17.TextColor3 = Color3.fromRGB(56 + 199, 709 - 454, 850 - 595);
+Instance.new(v7("\110\7\151\89\95\85\43\166", "\45\59\78\212\54"), v17);
+v18.Parent = v11;
+v18.Position = UDim2.new(0, 0 + 0, 0.85, 0 + 0);
+v18.Size = UDim2.new(1, 0 + 0, 0, 20);
+v18.Text = v7("\35\66\130\159\147\61\247\176\39\87\138\159\143\32\170\190\94\24", "\144\112\54\227\235\230\78\205");
+v18.TextColor3 = Color3.fromRGB(150, 110 + 40, 71 + 79);
+v18.BackgroundTransparency = 1434 - (797 + 636);
+local function v70()
+	local FlatIdent_43626 = 0;
+	while true do
+		if (FlatIdent_43626 == 1) then
+			v10:Destroy();
+			break;
+		end
+		if (0 == FlatIdent_43626) then
+			v8:Create(v11, TweenInfo.new(0.3 - 0), {[v7("\128\33\21\249", "\59\211\72\111\156\176")]=UDim2.new(1619 - (1427 + 192), 0 + 0, 0 - 0, 0 + 0),[v7("\108\134\224\38\73\149\236\56\64\131\215\63\79\137\240\61\79\149\230\35\77\158", "\77\46\231\131")]=(1 + 0)}):Play();
+			task.wait(326.3 - (192 + 134));
+			FlatIdent_43626 = 1;
+		end
+	end
+end
+v14.MouseButton1Click:Connect(v70);
+v17.MouseButton1Click:Connect(function()
+	local FlatIdent_8FBAE = 0;
+	local v155;
+	while true do
+		if (FlatIdent_8FBAE == 0) then
+			v155 = 1276 - (316 + 960);
+			while true do
+				if (v155 == (0 + 0)) then
+					setclipboard(v20);
+					v18.Text = "Đã copy link Get Key!";
+					break;
+				end
+			end
+			break;
+		end
+	end
+end);
+v16.MouseButton1Click:Connect(function()
+	if (v15.Text == v19) then
+		local v187 = 0 + 0;
+		while true do
+			if (v187 == 1) then
+				v21();
+				break;
+			end
+			if (v187 == (0 + 0)) then
+				v18.Text = "KEY CHÍNH XÁC!";
+				v70();
+				v187 = 3 - 2;
+			end
+		end
+	else
+		local FlatIdent_651C5 = 0;
+		local v189;
+		while true do
+			if (FlatIdent_651C5 == 0) then
+				v18.Text = "SAI KEY RỒI!";
+				v189 = v11.Position;
+				FlatIdent_651C5 = 1;
+			end
+			if (FlatIdent_651C5 == 1) then
+				for v198 = 552 - (83 + 468), 1811 - (1202 + 604) do
+					local FlatIdent_956D = 0;
+					local v199;
+					local v200;
+					while true do
+						if (FlatIdent_956D == 1) then
+							while true do
+								if (v199 == (0 - 0)) then
+									v200 = 0 - 0;
+									while true do
+										if (v200 == (325 - (45 + 280))) then
+											v11.Position = v189 + UDim2.new(0, math.random(-(5 + 0), 5 + 0), 0, 0 + 0);
+											task.wait(0.05 + 0);
+											break;
+										end
+									end
+									break;
+								end
+							end
+							break;
+						end
+						if (FlatIdent_956D == 0) then
+							v199 = 0 - 0;
+							v200 = nil;
+							FlatIdent_956D = 1;
+						end
+					end
+				end
+				v11.Position = v189;
+				break;
+			end
+		end
+	end
+end);
+local v71, v72, v73;
+v11.InputBegan:Connect(function(v156)
+	if ((v156.UserInputType == Enum.UserInputType.MouseButton1) or (v156.UserInputType == Enum.UserInputType.Touch)) then
+		local FlatIdent_D14D = 0;
+		local v191;
+		while true do
+			if (FlatIdent_D14D == 0) then
+				v191 = 0 + 0;
+				while true do
+					if (v191 == (1 - 0)) then
+						v73 = v11.Position;
+						break;
+					end
+					if (v191 == 0) then
+						v71 = true;
+						v72 = v156.Position;
+						v191 = 1912 - (340 + 1571);
+					end
+				end
+				break;
+			end
+		end
+	end
+end);
+v9.InputChanged:Connect(function(v157)
+	if (v71 and ((v157.UserInputType == Enum.UserInputType.MouseMovement) or (v157.UserInputType == Enum.UserInputType.Touch))) then
+		local FlatIdent_F26C = 0;
+		local v192;
+		local v193;
+		while true do
+			if (FlatIdent_F26C == 1) then
+				while true do
+					if (v192 == (1772 - (1733 + 39))) then
+						v193 = v157.Position - v72;
+						v11.Position = UDim2.new(v73.X.Scale, v73.X.Offset + v193.X, v73.Y.Scale, v73.Y.Offset + v193.Y);
+						break;
+					end
+				end
+				break;
+			end
+			if (FlatIdent_F26C == 0) then
+				v192 = 0 + 0;
+				v193 = nil;
+				FlatIdent_F26C = 1;
+			end
+		end
+	end
+end);
+v9.InputEnded:Connect(function(v158)
+	if ((v158.UserInputType == Enum.UserInputType.MouseButton1) or (v158.UserInputType == Enum.UserInputType.Touch)) then
+		v71 = false;
+	end
+end);
